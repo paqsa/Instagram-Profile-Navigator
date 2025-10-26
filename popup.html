@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Navigator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <div class="icon-wrapper">
+                <svg class="instagram-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <circle cx="18" cy="6" r="1" fill="currentColor"></circle>
+                </svg>
+            </div>
+            <h1 class="title">Instagram Navigator</h1>
+            <p class="subtitle">✨ Enter a username and navigate to their profile</p>
+        </div>
+        
+        <div class="card">
+            <div class="input-wrapper">
+                <div class="input-icon">@</div>
+                <input 
+                    type="text" 
+                    id="username" 
+                    placeholder="Enter username..."
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+            </div>
+            
+            <button id="goButton" class="go-btn">
+                <span class="btn-text">Go to Profile</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </button>
+        </div>
+        
+        <div id="error" class="error">
+            <svg class="error-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <span class="error-text"></span>
+        </div>
+        
+        <div class="info-cards">
+            <div class="info-card">
+                <div class="info-icon">✓</div>
+                <div class="info-text">Auto @ removal</div>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">⚡</div>
+                <div class="info-text">Press Enter</div>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">🔒</div>
+                <div class="info-text">Safe & Fast</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p class="example-text">Examples:</p>
+            <div class="example-tags">
+                <span class="tag">username</span>
+                <span class="tag">@user.name</span>
+                <span class="tag">user_123</span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

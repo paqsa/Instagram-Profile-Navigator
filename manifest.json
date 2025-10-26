@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Profile Navigator",
+  "name_ka": "Instagram Profile Navigator",
+  "version": "1.0",
+  "description": "Enter your username and go to your Instagram profile.",
+  "description_en": "Enter username and navigate to Instagram profile",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab"
+  ]
+}
